@@ -1,51 +1,58 @@
-Iris Flower Classifier
+Iris Flower Classifier:
+
 A simple machine learning project that predicts the species of an Iris flower using a Decision Tree Classifier from scikit-learn.
 
-Features
-Uses the built-in Iris dataset from scikit-learn
+Features:
 
-Splits data into training and testing sets
+. Uses the built-in Iris dataset from scikit-learn
 
-Trains a Decision Tree model
+. Splits data into training and testing sets
 
-Evaluates model accuracy
+. Trains a Decision Tree model
 
-Accepts user input for flower measurements
+. Evaluates model accuracy
 
-Predicts the flower species (setosa, versicolor, or virginica)
+. Accepts user input for flower measurements
 
-Dataset
+. Predicts the flower species (setosa, versicolor, or virginica)
+
+Dataset:
+
 The Iris dataset contains 150 flower samples with 4 input features:
 
-Sepal length
+. Sepal length
 
-Sepal width
+. Sepal width
 
-Petal length
+. Petal length
 
-Petal width
+. Petal width
 
 Target classes:
 
-Setosa
+. Setosa
 
-Versicolor
+. Versicolor
 
-Virginica
+. Virginica
 
-Requirements
+Requirements:
+
 Install Python packages:
 
-bash
-pip install scikit-learn
-Project Code
+> pip install scikit-learn
+
+Project Code:
+
 Save your Python file as iris_classifier.py.
 
-Run the project
-bash
-python iris_classifier.py
-Example output
-bash
+Run the project:
+
+
+> python iris_classifier.py
+
+Example output:
+
 Accuracy: 1.0
 
 Enter flower measurements:
@@ -55,15 +62,17 @@ Sepal Width: 3.5
 Petal Length: 1.4
 Petal Width: 0.2
 Predicted class: setosa
-How it works
-Load the Iris dataset
 
-Split the dataset into training and test data
+How it works:
 
-Train a Decision Tree model
+1. Load the Iris dataset
 
-Test the model accuracy
+2. Split the dataset into training and test data
 
-Take user input
+3. Train a Decision Tree model
 
-Predict the flower type
+4. Test the model accuracy
+
+5. Take user input
+
+6. Predict the flower type
